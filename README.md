@@ -2,7 +2,7 @@
  
 Two LLM agents built from scratch (no agent frameworks) to understand how tool-using agents work, and how they fail. Both run fully locally with [Ollama](https://ollama.com) through its OpenAI-compatible API.
  
-## 1. `price_agent/`: web agent
+## 1. `track_agent/`: web agent
 Finds the price of a product online without being given a URL.
  
 - **Tools:** `search_web` (DuckDuckGo) and `fetch_page` (requests + BeautifulSoup)
