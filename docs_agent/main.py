@@ -2,7 +2,7 @@ from config import SYSTEM_PROMPT
 from agent import run_agent
 
 messages = [{"role": "system", "content": SYSTEM_PROMPT},
-           {"role": "user", "content": "What are the main limitation of CDState?"}]
+           {"role": "user", "content": "Which use does CanSig have in the treatment of cancer?"},]
 
 print(run_agent(messages))
 
